@@ -1,0 +1,11 @@
+{
+  "name": "dead-mans-switch",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Dead Man's Switch: an agent wallet collects its coin's creator fees. Stop buying and it burns them all.",
+  "scripts": { "start": "node server/index.js", "build": "node build.mjs", "test": "node --test test/*.test.js" },
+  "engines": { "node": ">=20" },
+  "dependencies": { "@pump-fun/pump-sdk": "4.3.2", "@solana/spl-token": "^0.4.15", "@solana/web3.js": "^1.99.0", "bn.js": "^5.2.5", "bs58": "^5.0.0", "buffer": "^6.0.3", "esbuild": "^0.25.12" },
+  "devDependencies": { "three": "^0.170.0" }
+}
