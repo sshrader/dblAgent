@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Agent coin concepts</title>
+<meta name="claude:search" content="Three live 3D concept pages for a coin whose agent claims its own fees and burns supply: a wall of cipher rotors being cracked, a circuit board with two rival agents, and a golden quantum computer being cooled. Flip between them and press buy or sell to see pretend trades.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..900&display=swap">
+<style>
+:root{--bg:#1a2be0;--ink:#fff;--dim:#c6ccff;--hot:#ffe14a;--onhot:#10163f;--buy:#ffe14a;--sell:#ff9ad5}
+.k2{--bg:#8f1027;--ink:#fff;--dim:#ffc9c4;--hot:#ffc44d;--onhot:#3c0410;--buy:#7df0ff;--sell:#ffc44d}
+.k3{--bg:#c9dfea;--ink:#0c2238;--dim:#3c566c;--hot:#4b22d9;--onhot:#fff;--buy:#4b22d9;--sell:#c2387a}
+*{box-sizing:border-box;min-width:0}html,body{height:100%}
+body{margin:0;overflow:hidden;background:var(--bg);color:var(--ink);font:400 17px/1.45 Archivo,"Helvetica Neue",Arial,sans-serif;transition:background .5s}
+canvas{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none}
+body::before{content:"";position:fixed;z-index:1;inset:0;pointer-events:none;background:linear-gradient(90deg,var(--bg) 8%,color-mix(in srgb,var(--bg) 82%,transparent) 27%,transparent 46%)}header,main,aside,.note{position:fixed;z-index:2}button{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation}:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+header{inset:18px 24px auto;display:flex;gap:6px}header button{min-height:44px;padding:0 16px;border:0;background:none;color:var(--dim);border-bottom:3px solid transparent}header [aria-pressed=true]{color:var(--ink);font-weight:700;border-color:var(--hot)}
+main{left:40px;bottom:36px;width:min(440px,calc(100vw - 48px))}
+h1{margin:0;font-size:clamp(40px,5.2vw,76px);line-height:.92;font-weight:850;font-stretch:112%;letter-spacing:-.02em}
+h2{margin:12px 0 0;font-size:22px;line-height:1.2;font-weight:700;color:var(--hot)}p{margin:8px 0 0;max-width:42ch}
+dl{display:flex;gap:26px;margin:20px 0 0}dt{font-size:14px;color:var(--dim)}dd{margin:0;font-size:27px;line-height:1.1;font-weight:750;font-variant-numeric:tabular-nums}
+.bar{height:8px;margin-top:14px;background:color-mix(in srgb,var(--ink) 22%,transparent)}.bar i{display:block;height:100%;background:var(--hot);width:0;transition:width .5s}
+.act{display:flex;gap:10px;margin-top:18px}.act button{min-height:48px;padding:0 24px;border:2px solid var(--ink);background:none;font-weight:700}.act .b{background:var(--hot);color:var(--onhot);border-color:var(--hot)}
+aside{right:20px;top:74px;width:288px;padding:6px 14px;background:color-mix(in srgb,var(--bg) 88%,transparent);font-variant-numeric:tabular-nums;font-size:15px}aside div{display:flex;justify-content:space-between;gap:10px;padding:5px 0;border-bottom:1px solid color-mix(in srgb,var(--ink) 18%,transparent)}aside .burn{font-weight:750;color:var(--hot);border-width:2px}aside .u{color:var(--buy)}aside .d{color:var(--sell)}
+.note{right:20px;bottom:20px;padding:10px 14px;background:color-mix(in srgb,var(--bg) 88%,transparent);font-size:14px;color:var(--dim);text-align:right;max-width:288px;margin:0}
+@media(max-width:800px){body::before{background:linear-gradient(0deg,var(--bg) 34%,color-mix(in srgb,var(--bg) 84%,transparent) 42%,transparent 52%,transparent 80%,color-mix(in srgb,var(--bg) 90%,transparent) 92%)}header{inset:8px 6px auto;justify-content:space-between;gap:0}header button{padding:0 9px;font-size:15px}main{left:18px;right:18px;bottom:16px;width:auto}h1{font-size:44px}h2{margin-top:6px;font-size:19px}p{font-size:16px;line-height:1.35;margin-top:4px}dl{margin-top:10px;gap:22px}dd{font-size:22px}.act{margin-top:12px}.act button{flex:1;padding:0}aside{top:56px;left:8px;right:8px;width:auto;padding:0 10px;font-size:14px}aside div:nth-child(n+4){display:none}.note{display:none}}
+</style></head><body>
+<canvas id="c" aria-hidden="true"></canvas>
+<header role="group" aria-label="Concepts"><button data-k="keybreaker">Keybreaker</button><button data-k="double-agent">Double Agent</button><button data-k="zero-kelvin">Zero Kelvin</button></header>
+<aside id="tape" aria-label="Pretend trades"></aside>
+<main><h1 id="t"></h1><h2 id="s"></h2><p id="p"></p><dl id="d"></dl><div class="bar"><i id="bar"></i></div><div class="act"><button class="b" id="buy">Buy 1 SOL</button><button id="sell">Sell 1 SOL</button></div></main>
+<p class="note">Concept with pretend trades, sped up so you can see it work. Real burns depend on real trading.</p>
+<script type="module" src="app.js"></script></body></html>
